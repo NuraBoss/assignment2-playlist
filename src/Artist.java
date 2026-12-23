@@ -50,4 +50,5 @@ public class Artist {
 
         return name + " (" + genre + ", since " + debutYear + ")";
     }
+
 }

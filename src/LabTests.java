@@ -59,7 +59,7 @@ public class LabTests {
                         && s1.duration().equals("4:32"));
 
         Playlist playlist = new Playlist("Favorites", 5);
-        boolean added1 = playlist.add(s2);
+        boolean added1 = playlist.add(s1);
         boolean added2 = playlist.add(s2);
 
         check("Adding songs updates count and total duration",
